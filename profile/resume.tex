@@ -1,0 +1,189 @@
+\documentclass[10.5pt,a4paper]{article}
+\usepackage{tikz}
+
+% ---------- Packages ----------
+\usepackage[margin=1.05cm, top=0.85cm, bottom=0.85cm]{geometry}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tikz}
+\usepackage{ragged2e}
+\usepackage{setspace}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{wrapfig}
+
+
+\geometry{
+    top=1cm,
+    bottom=1cm,
+    left=1.5cm,
+    right=1.5cm
+}
+% ---------- Colors ----------
+\definecolor{headingblue}{RGB}{70,110,155}
+\definecolor{rulegray}{RGB}{120,120,120}
+\definecolor{barblue}{RGB}{120,150,190}
+
+% ---------- General setup ----------
+\pagestyle{empty}
+\setstretch{1.0}
+\setlength{\parindent}{0pt}
+\renewcommand{\familydefault}{\rmdefault}
+
+% Section title formatting: colored, with a horizontal rule underneath
+\titleformat{\section}
+  {\Large\bfseries\color{headingblue}}
+  {}{0em}{}
+  [\vspace{1pt}{\color{rulegray}\hrule height 0.6pt}\vspace{1pt}]
+\titlespacing*{\section}{0pt}{7pt}{3pt}
+
+\newcommand{\profileheading}[1]{%
+  {\Large\bfseries\color{headingblue} #1}\par
+  \vspace{1pt}
+  {\color{rulegray}\rule{0.75\textwidth}{0.6pt}}
+  \vspace{1pt}
+}
+
+% Subsection-like items (education / internship headers) — italic bold
+\newcommand{\entryheader}[2]{%
+  \noindent\textit{\textbf{#1}} \hfill \textit{\textbf{#2}}\par\vspace{1pt}
+}
+
+% A left blue vertical bar used for indented detail lines (as in original)
+\newcommand{\barline}[1]{%
+  \noindent
+  \begin{tikzpicture}
+    \draw[barblue, line width=1.3pt] (0,-0.02) -- (0,0.3);
+  \end{tikzpicture}%
+  \hspace{5pt}%
+  \parbox[t]{\dimexpr\linewidth-14pt}{\node  {} #1}\par\vspace{4pt}
+}
+
+% Bullet list style matching the tight bullets in the original
+\newlist{cvitemize}{itemize}{1}
+\setlist[cvitemize]{leftmargin=14pt, itemsep=1pt, topsep=1pt, label=\textbullet}
+
+\begin{document}
+
+% ================= HEADER =================
+\begin{minipage}[t]{0.72\textwidth}
+  {\fontsize{25}{27}\selectfont \textbf{Achraf DJARALLAH}}\\[6pt]
+  {\small \href{mailto:achrafdjarallah@gmail.com}{achrafdjarallah@gmail.com} \quad $\bullet$ \quad +33 7 67 03 98 00}
+\end{minipage}%
+\hfill
+\begin{wrapfigure}{r}{0.23\textwidth}
+    \vspace{-45pt}
+    \centering
+    \fbox{\includegraphics[width=0.18\textwidth]{headshot.png}}
+    \vspace{-30pt}
+\end{wrapfigure}
+
+
+
+% ================= PROFILE =================
+\vspace{10pt}
+
+\noindent 
+
+Computer Science graduate from \textbf{Grenoble INP -- Ensimag} with a strong background in software engineering, algorithms, and distributed systems. Experienced in designing and implementing reliable software through academic and industrial projects. I enjoy solving complex technical problems, writing maintainable code, and collaborating to build products that have a real impact on users.
+
+
+
+
+
+% ================= EDUCATION =================
+\section{Education}
+
+\entryheader{Grenoble INP - Ensimag}{2023--2026}
+\barline{\textbf{Engineering/Master's degree in Computer Science and Applied Mathematics}}
+\entryheader{Université Grenoble Alpes} {2021--2023}
+\barline{\textbf{Bachelor's degree}}
+
+% ================= INTERNSHIP =================
+\section{Internships}
+
+\entryheader{Dassault Systèmes -- CATIA STIMULUS (Meylan, France)}{Mar. 2026 -- Aug. 2026}
+
+\begin{cvitemize}
+\item Redesigned the numerical constraint solver used by CATIA STIMULUS, an engineering
+simulation tool for validating complex system models.
+\item Replaced the existing solver with a
+\textbf{simplex-based} algorithm implemented in \textbf{OCaml}, improving
+constraint solving scalability.
+    \item Integrated the \textbf{ocp-simplex} library and improved scalability on difficult
+    industrial models from approximately 10--15 variables to 40--50 variables.
+\item Investigated the integration of \textbf{SMT solving} techniques using \textbf{Z3}
+for advanced optimization.
+\end{cvitemize}
+
+
+\entryheader{GIPSA-Lab -- Machine Learning Research Internship}{Jun. 2024 -- Aug. 2024}
+
+\begin{cvitemize}
+    \item Investigated the combination of weak classifiers through logical analysis of
+    optimization objectives.
+    \item Implemented and evaluated boosting algorithms, including
+    \textbf{AdaBoost}, using \textbf{scikit-learn}.
+    \item Explored heuristics for combining multiple classifiers.
+\end{cvitemize}
+
+% ================= PROJECTS =================
+\section{Projects}
+\begin{cvitemize}
+
+\item Worked in a team of 5 to implement a \textbf{Deca compiler} using \textbf{\textit{Java}} and \textbf{\textit{ANTLR4}}, based on a formal grammar specification. Developed a functional compiler enriched with \textbf{syntax} and \textbf{context error detection}.
+\item Developed a \textbf{Python} machine learning pipeline for \textbf{time-series classification}
+of human activities using smartphone accelerometer and gyroscope data. Processed sensor signals,
+trained classification models, and achieved \textbf{94\% accuracy} in activity recognition.
+
+
+\item Implemented core \textbf{operating system mechanisms} from scratch in \textbf{C}, including memory allocation, formatted output, and process scheduling.
+
+\item Designed and implemented a \textbf{RISC-V processor model} in \textbf{VHDL} from the ISA specification, with assembly-level tests for instruction execution.
+
+\item Developed \textbf{Clinico}, an ongoing personal project of a medical appointment management application. Designed a \textbf{backend architecture} with API-driven communication and a structured \textbf{PostgreSQL} database, alongside an interactive calendar interface built with \textbf{\textit{React}}.
+
+\item Developed a distributed \textbf{Makefile executor} in \textbf{Rust} using \textbf{gRPC}, parsing Makefiles and coordinating job execution across multiple worker nodes.
+
+\item Developed a modular \textbf{3D rendering engine} in \textbf{Python} using object-oriented design, implementing geometric transformations, lighting, and shading.
+
+
+
+
+\end{cvitemize}
+
+
+
+
+
+
+
+
+% ================= SKILLS =================
+
+\section{Skills}
+
+
+\textbf{Technologies:} Python, C, C++, Java, OCaml, Git, Linux, Bash, SQL
+
+\vspace{3pt}
+
+\textbf{Languages:}
+French/Arabic: Bilingual
+\quad
+English: TOEFL 109/120
+
+\section{Other Activities}
+
+\begin{cvitemize}
+    \item Professional oil painter and online art teacher with an audience of
+    more than \textbf{80,000 followers}.
+\end{cvitemize}
+
+
+\end{document}

@@ -1,0 +1,15 @@
+name: job-fetcher
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: jobs
+      POSTGRES_PASSWORD: jobs   # fine for a database only your Mac can reach
+      POSTGRES_DB: jobs
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    restart: unless-stopped
+volumes:
+  pgdata:

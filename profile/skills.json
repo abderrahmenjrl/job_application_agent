@@ -1,0 +1,119 @@
+{
+  "categories": [
+    {
+      "name": "Programming and query languages",
+      "skills": [
+        {"name": "Python", "project_ids": ["glider-traffic", "human-activity-recognition", "3d-renderer"]},
+        {"name": "C", "project_ids": ["os-mechanisms", "norinori-solver"]},
+        {"name": "C++", "project_ids": ["branch-prediction"]},
+        {"name": "Java", "project_ids": ["deca-compiler"]},
+        {"name": "OCaml", "source": "Dassault Systèmes internship"},
+        {"name": "Rust", "project_ids": ["distributed-make"]},
+        {"name": "Assembly", "project_ids": ["risc-v-processor"]},
+        {"name": "Bash", "source": "CV skills section"},
+        {"name": "SQL", "source": "CV skills section"}
+      ]
+    },
+    {
+      "name": "Development tools and infrastructure",
+      "skills": [
+        {"name": "Git", "source": "CV skills section"},
+        {"name": "Linux", "source": "CV skills section"},
+        {"name": "Make", "project_ids": ["distributed-make"]},
+        {"name": "Docker", "project_ids": ["glider-traffic"]},
+        {"name": "Kubernetes", "project_ids": ["glider-traffic"]},
+        {"name": "LaTeX", "source": "CV source and project descriptions"}
+      ]
+    },
+    {
+      "name": "Web development and databases",
+      "skills": [
+        {"name": "React", "project_ids": ["clinico"]},
+        {"name": "Backend architecture", "project_ids": ["clinico"]},
+        {"name": "API integration", "project_ids": ["clinico"]},
+        {"name": "Database design", "project_ids": ["clinico"]},
+        {"name": "PostgreSQL", "project_ids": ["clinico"]},
+        {"name": "MongoDB", "project_ids": ["glider-traffic"]}
+      ]
+    },
+    {
+      "name": "Distributed systems and data engineering",
+      "skills": [
+        {"name": "Distributed systems", "project_ids": ["distributed-make", "glider-traffic"]},
+        {"name": "Distributed task execution", "project_ids": ["distributed-make"]},
+        {"name": "gRPC", "project_ids": ["distributed-make"]},
+        {"name": "Real-time data processing", "project_ids": ["glider-traffic"]},
+        {"name": "Kafka", "project_ids": ["glider-traffic"]},
+        {"name": "PySpark", "project_ids": ["glider-traffic"]}
+      ]
+    },
+    {
+      "name": "Machine learning and signal processing",
+      "skills": [
+        {"name": "Time-series classification", "project_ids": ["human-activity-recognition"]},
+        {"name": "Sensor signal processing", "project_ids": ["human-activity-recognition"]},
+        {"name": "Model training and evaluation", "project_ids": ["human-activity-recognition"], "source": "GIPSA-Lab internship"},
+        {"name": "scikit-learn", "source": "GIPSA-Lab internship"},
+        {"name": "Ensemble learning", "source": "GIPSA-Lab internship"},
+        {"name": "Boosting (AdaBoost)", "source": "GIPSA-Lab internship"}
+      ]
+    },
+    {
+      "name": "Optimization and constraint solving",
+      "skills": [
+        {"name": "Numerical constraint solving", "source": "Dassault Systèmes internship"},
+        {"name": "Simplex algorithm", "source": "Dassault Systèmes internship"},
+        {"name": "ocp-simplex", "source": "Dassault Systèmes internship"},
+        {"name": "SMT solving with Z3", "source": "Dassault Systèmes internship", "scope": "Investigated integration for optimization"},
+        {"name": "SAT solving", "aliases": ["SAT solver"], "project_ids": ["norinori-solver"]},
+        {"name": "Propositional logic", "project_ids": ["norinori-solver"]}
+      ]
+    },
+    {
+      "name": "Software design and compilers",
+      "skills": [
+        {"name": "Object-oriented programming", "project_ids": ["deca-compiler", "branch-prediction", "3d-renderer"]},
+        {"name": "Modular design", "project_ids": ["deca-compiler", "branch-prediction", "3d-renderer"]},
+        {"name": "Polymorphism", "project_ids": ["branch-prediction"]},
+        {"name": "Compiler development", "project_ids": ["deca-compiler"]},
+        {"name": "ANTLR4", "project_ids": ["deca-compiler"]},
+        {"name": "Parsing and syntax analysis", "project_ids": ["deca-compiler", "distributed-make"]},
+        {"name": "Contextual verification", "project_ids": ["deca-compiler"]},
+        {"name": "Code generation", "project_ids": ["deca-compiler"]}
+      ]
+    },
+    {
+      "name": "Systems programming and computer architecture",
+      "skills": [
+        {"name": "Memory allocation", "project_ids": ["os-mechanisms"]},
+        {"name": "Process scheduling", "project_ids": ["os-mechanisms"]},
+        {"name": "VHDL", "project_ids": ["risc-v-processor"]},
+        {"name": "RISC-V", "project_ids": ["risc-v-processor"]},
+        {"name": "Processor modeling and verification", "project_ids": ["risc-v-processor"]},
+        {"name": "Branch prediction", "project_ids": ["branch-prediction"]},
+        {"name": "Trace-based performance analysis", "project_ids": ["branch-prediction"]}
+      ]
+    },
+    {
+      "name": "Computer graphics",
+      "skills": [
+        {"name": "3D rendering", "project_ids": ["3d-renderer"]},
+        {"name": "Geometric transformations", "project_ids": ["3d-renderer"]},
+        {"name": "Lighting and shading", "project_ids": ["3d-renderer"]}
+      ]
+    },
+    {
+      "name": "Collaboration, teaching and arts",
+      "skills": [
+        {"name": "Team collaboration", "project_ids": ["deca-compiler"], "scope": "Five-person development team"},
+        {"name": "Online art instruction", "source": "CV other activities"},
+        {"name": "Oil painting", "source": "CV other activities"}
+      ]
+    }
+  ],
+  "languages": [
+    {"name": "French", "proficiency": "Bilingual"},
+    {"name": "Arabic", "proficiency": "Bilingual"},
+    {"name": "English", "proficiency": "TOEFL 109/120"}
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "target_roles": ["Software Engineer"],
+  "accepted_contracts": ["fulltime"],
+  "target_countries": [
+    "Lithuania",
+    "France",
+    "Czech Republic",
+    "Switzerland",
+    "Germany",
+    "Netherlands",
+    "Denmark",
+    "Finland",
+    "Iceland",
+    "Norway",
+    "Sweden",
+    "Estonia",
+    "Latvia",
+    "Austria",
+    "Luxembourg",
+    "United Kingdom",
+    "Ireland"
+  ],
+  "high_priority_countries": ["Lithuania"],
+  "location_restrictions": {
+    "France": {
+      "rule": "Accept only the listed cities or areas. Flag uncertain proximity for review.",
+      "cities": ["Grenoble", "Annecy", "Lyon", "Chambéry", "Paris"],
+      "areas": ["Paris suburbs", "Cities in or near the French Alps"]
+    }
+  },
+  "employer_preferences": {
+    "preferred": "A company that develops its own product",
+    "flags": {
+      "consulting_firm": {
+        "condition": "The hiring employer is a consulting firm.",
+        "deal_breaker": false
+      },
+      "recruiting_agency_posting": {
+        "condition": "A third-party recruiting agency posted the job on behalf of the employer.",
+        "deal_breaker": false
+      }
+    },
+    "assessment_rule": "Evaluate the employer and the posting organization independently. Report unknown when evidence is insufficient."
+  }
+}

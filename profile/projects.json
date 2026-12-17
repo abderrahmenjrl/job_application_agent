@@ -1,0 +1,108 @@
+[
+  {
+    "id": "deca-compiler",
+    "name": "Deca Compiler",
+    "category": "Compilers",
+    "description": "Worked in a team of five to build an object-oriented compiler for Deca.",
+    "technologies": ["Java", "ANTLR4"],
+    "achievements": [
+      "Designed modular compiler components from a formal grammar specification.",
+      "Implemented syntax analysis, contextual verification, error detection and code generation."
+    ]
+  },
+  {
+    "id": "glider-traffic",
+    "name": "Real-Time Glider Traffic Monitoring",
+    "category": "Data Engineering",
+    "description": "Built a distributed system to monitor glider traffic in real time.",
+    "technologies": ["Python", "Kafka", "PySpark", "MongoDB", "Docker", "Kubernetes"],
+    "achievements": [
+      "Ingested and processed traffic data with Kafka, PySpark and Python, and stored it in MongoDB.",
+      "Containerized the application with Docker and deployed it on Kubernetes for scalable distributed execution."
+    ]
+  },
+  {
+    "id": "human-activity-recognition",
+    "name": "Human Activity Recognition",
+    "category": "Machine Learning",
+    "description": "Built a Python pipeline to classify human activities from smartphone sensor time series.",
+    "technologies": ["Python"],
+    "achievements": [
+      "Processed accelerometer and gyroscope signals and trained classification models.",
+      "Achieved 94% accuracy in activity recognition."
+    ]
+  },
+  {
+    "id": "clinico",
+    "name": "Clinico",
+    "category": "Full-Stack Development",
+    "description": "Ongoing personal project for managing medical appointments.",
+    "technologies": ["React", "PostgreSQL"],
+    "achievements": [
+      "Designed the backend architecture around API communication and a structured PostgreSQL database.",
+      "Built an interactive appointment calendar in React."
+    ]
+  },
+  {
+    "id": "risc-v-processor",
+    "name": "RISC-V Processor Model",
+    "category": "Computer Architecture",
+    "description": "Implemented a processor model in VHDL following the RISC-V instruction set specification.",
+    "technologies": ["VHDL", "RISC-V", "Assembly"],
+    "achievements": [
+      "Wrote assembly tests to verify functional correctness.",
+      "Built a processor model capable of running Space Invaders."
+    ]
+  },
+  {
+    "id": "branch-prediction",
+    "name": "Branch Prediction Simulator",
+    "category": "Computer Architecture",
+    "description": "Developed a modular, object-oriented branch prediction simulator in C++.",
+    "technologies": ["C++"],
+    "achievements": [
+      "Used polymorphism to implement gshare, PHT and the Jiménez-Lin perceptron predictor.",
+      "Designed a configurable metapredictor and optimized its parameters through trace-based performance analysis."
+    ]
+  },
+  {
+    "id": "os-mechanisms",
+    "name": "Operating System Mechanisms",
+    "category": "Systems Programming",
+    "description": "Implemented core operating system mechanisms from scratch in C.",
+    "technologies": ["C"],
+    "achievements": [
+      "Implemented memory allocation, formatted output and process scheduling."
+    ]
+  },
+  {
+    "id": "distributed-make",
+    "name": "Distributed Makefile Executor",
+    "category": "Distributed Systems",
+    "description": "Built a distributed Makefile executor in Rust.",
+    "technologies": ["Rust", "gRPC", "Make"],
+    "achievements": [
+      "Parsed Makefiles and coordinated job execution across multiple worker nodes using gRPC."
+    ]
+  },
+  {
+    "id": "3d-renderer",
+    "name": "3D Rendering Engine",
+    "category": "Computer Graphics",
+    "description": "Built a modular 3D rendering engine in Python using object-oriented design.",
+    "technologies": ["Python"],
+    "achievements": [
+      "Implemented geometric transformations, lighting and shading to render images from 3D models."
+    ]
+  },
+  {
+    "id": "norinori-solver",
+    "name": "NoriNori Puzzle Solver",
+    "category": "Constraint Solving",
+    "description": "Developed a SAT-based solver for NoriNori puzzles in C.",
+    "technologies": ["C", "SAT solver"],
+    "achievements": [
+      "Encoded puzzle constraints as propositional logic clauses and used a SAT solver to compute valid solutions."
+    ]
+  }
+]

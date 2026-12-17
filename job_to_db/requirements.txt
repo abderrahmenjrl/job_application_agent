@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+psycopg[binary]
+openai>=2,<3
+pypdf>=5
+python-dotenv>=1.0,<2

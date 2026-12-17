@@ -1,0 +1,4 @@
+.texmf/
+.env
+.env.*
+!.env.example
